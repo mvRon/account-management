@@ -1,4 +1,4 @@
-package com.example.myfirstapp.ui
+package com.ronm.accountmanagement.ui
 
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.statusBarsPadding
@@ -7,7 +7,7 @@ import androidx.compose.foundation.lazy.items
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
-import com.example.myfirstapp.data.sampleUsers
+import com.ronm.accountmanagement.data.sampleUsers
 
 @Composable
 fun UserListScreen(

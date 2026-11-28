@@ -1,4 +1,4 @@
-package com.example.myfirstapp.data
+package com.ronm.accountmanagement.data
 
 val sampleUsers = listOf(
     User(1, "An", "Lập trình viên", "an@mail.com", 12),

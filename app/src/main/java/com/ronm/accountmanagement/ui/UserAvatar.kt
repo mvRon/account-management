@@ -1,4 +1,4 @@
-package com.example.myfirstapp.ui
+package com.ronm.accountmanagement.ui
 
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Box

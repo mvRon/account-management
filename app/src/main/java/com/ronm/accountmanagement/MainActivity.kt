@@ -1,4 +1,4 @@
-package com.example.myfirstapp
+package com.ronm.accountmanagement
 
 import android.os.Bundle
 import androidx.activity.ComponentActivity
@@ -9,8 +9,8 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.tooling.preview.Preview
-import com.example.myfirstapp.ui.AppNavigation
-import com.example.myfirstapp.ui.theme.MyFirstAppTheme
+import com.ronm.accountmanagement.ui.AppNavigation
+import com.ronm.accountmanagement.ui.theme.AccountManagementTheme
 
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -35,7 +35,7 @@ fun Greeting(name: String, modifier: Modifier = Modifier) {
 @Preview(showBackground = true)
 @Composable
 fun GreetingPreview() {
-    MyFirstAppTheme {
+    AccountManagementTheme {
         Greeting("Android")
     }
 }

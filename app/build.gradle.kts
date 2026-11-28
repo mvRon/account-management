@@ -5,13 +5,13 @@ plugins {
 }
 
 android {
-    namespace = "com.example.myfirstapp"
+    namespace = "com.ronm.accountmanagement"
     compileSdk {
         version = release(37)
     }
 
     defaultConfig {
-        applicationId = "com.example.myfirstapp"
+        applicationId = "com.ronm.accountmanagement"
         minSdk = 24
         targetSdk = 37
         versionCode = 1

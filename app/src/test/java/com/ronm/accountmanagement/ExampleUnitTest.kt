@@ -1,4 +1,4 @@
-package com.example.myfirstapp
+package com.ronm.accountmanagement
 
 import org.junit.Test
 

@@ -1,4 +1,4 @@
-package com.example.myfirstapp.ui.theme
+package com.ronm.accountmanagement.ui.theme
 
 import androidx.compose.material3.Typography
 import androidx.compose.ui.text.TextStyle

@@ -1,6 +1,5 @@
-package com.example.myfirstapp.ui
+package com.ronm.accountmanagement.ui
 
-import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.statusBarsPadding
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
@@ -13,10 +12,10 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
-import com.example.myfirstapp.data.FOLLOWED_IDS_KEY
-import com.example.myfirstapp.data.dataStore
-import com.example.myfirstapp.data.sampleUsers
-import com.example.myfirstapp.data.toggleFollowed
+import com.ronm.accountmanagement.data.FOLLOWED_IDS_KEY
+import com.ronm.accountmanagement.data.dataStore
+import com.ronm.accountmanagement.data.sampleUsers
+import com.ronm.accountmanagement.data.toggleFollowed
 import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.launch
 import kotlin.collections.mapNotNull

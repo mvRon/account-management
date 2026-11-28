@@ -1,4 +1,4 @@
-package com.example.myfirstapp.ui
+package com.ronm.accountmanagement.ui
 
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
@@ -14,7 +14,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
-import com.example.myfirstapp.data.User
+import com.ronm.accountmanagement.data.User
 
 
 @Composable

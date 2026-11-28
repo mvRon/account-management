@@ -1,4 +1,4 @@
-package com.example.myfirstapp.data
+package com.ronm.accountmanagement.data
 
 import androidx.room.Entity
 import androidx.room.PrimaryKey
