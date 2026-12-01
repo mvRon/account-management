@@ -18,5 +18,6 @@ interface UserDao {
     @Insert(onConflict = OnConflictStrategy.REPLACE)
     suspend fun insertUsers(users: List<User>)
 
-
+    @Query("SELECT COUNT(*) FROM User")
+    suspend fun countUsers(): Int
 }

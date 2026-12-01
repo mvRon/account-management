@@ -7,10 +7,12 @@ import androidx.compose.foundation.lazy.items
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
+import com.ronm.accountmanagement.data.User
 import com.ronm.accountmanagement.data.sampleUsers
 
 @Composable
 fun UserListScreen(
+    users: List<User>,
     followedIds: Set<Int>,
     onToggleFollow: (Int) -> Unit,
     onUserClick: (Int) -> Unit
@@ -20,7 +22,7 @@ fun UserListScreen(
             .statusBarsPadding()
             .background(color = Color.Gray)
     ) {
-        items(sampleUsers) { user ->
+        items(users) { user ->
             UserCard(
                 user,
                 isFollowing = user.id in followedIds,
